@@ -1,4 +1,4 @@
-# Hello, World.
+# Hello, world.
 
 ICT engineering student with a background in healthcare and a focus on frontend development, user experience and automation.
 
